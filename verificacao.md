@@ -29,3 +29,4 @@ As três somas por categoria coincidiram com os totais calculados diretamente no
 Confirmei no código que `graficos.py` lê `papelaria_limpa.csv` e soma `valor_venda` por categoria e por cidade. Executei o script, comparei os valores passados aos dois gráficos com os subtotais recalculados e regenerei os PNGs. As barras partem de zero e os dois gráficos usam o mesmo limite de escala. A conferência dos gráficos foi feita pelo código e pelos dados passados à renderização.
 
 O valor de R$ 20.059,00 no resumo estava correto. Explicitei as 180 vendas e as 548 unidades e incluí as lideranças verificadas. As conclusões se limitam aos registros locais de 1º de janeiro a 31 de março de 2026.
+"

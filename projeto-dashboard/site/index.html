@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vendas da papelaria</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="painel.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Vendas da papelaria</h1>
+      <p id="periodo">Carregando período…</p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="filtros" aria-label="Filtros">
+      <label>Cidade <select id="cidade" disabled><option value="">Todas</option></select></label>
+      <label>Categoria <select id="categoria" disabled><option value="">Todas</option></select></label>
+      <button type="button" id="limpar" disabled>Limpar filtros</button>
+    </section>
+    <p id="erro" role="alert" hidden></p>
+    <section class="indicadores" aria-label="Indicadores">
+      <article><h2>Valor total vendido</h2><p id="total">—</p></article>
+      <article><h2>Quantidade de vendas</h2><p id="vendas">—</p></article>
+      <article><h2>Ticket médio</h2><p id="ticket">—</p></article>
+    </section>
+    <p id="vazio" role="status" hidden>Nenhuma venda corresponde aos filtros selecionados.</p>
+    <div class="graficos">
+      <section class="cartao" aria-labelledby="titulo-categoria">
+        <h2 id="titulo-categoria">Valor vendido por categoria</h2>
+        <ul id="grafico-categoria" class="barras" aria-label="Valores por categoria"></ul>
+      </section>
+      <section class="cartao" aria-labelledby="titulo-cidade">
+        <h2 id="titulo-cidade">Valor vendido por cidade</h2>
+        <ul id="grafico-cidade" class="barras" aria-label="Valores por cidade"></ul>
+      </section>
+    </div>
+    <section class="cartao" aria-labelledby="titulo-tabela">
+      <h2 id="titulo-tabela">Registro de vendas</h2>
+      <p id="contagem" aria-live="polite"></p>
+      <div class="tabela-scroll" role="region" aria-label="Tabela de vendas com rolagem" tabindex="0">
+        <table id="tabela" aria-labelledby="titulo-tabela">
+          <thead><tr>
+            <th scope="col">Venda</th><th scope="col">Data</th><th scope="col">Cidade</th>
+            <th scope="col">Categoria</th><th scope="col">Produto</th><th scope="col">Unidades</th>
+            <th scope="col">Preço unitário</th><th scope="col">Pagamento</th><th scope="col">Valor</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
